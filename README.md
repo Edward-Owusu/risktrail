@@ -1,10 +1,14 @@
 # RiskTrail
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25579141.svg)](https://doi.org/10.5281/zenodo.25579141)
+[![Live demo](https://img.shields.io/badge/demo-risktrail--demo.streamlit.app-C8922A)](https://risktrail-demo.streamlit.app)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **A free, self-hosted GRC system of record for small and mid-sized organizations.** Keep your risk register, scoring, treatment plans, reviews and audit trail in one place, on your own server, without paying for an enterprise GRC platform.
 
 *RiskTrail* keeps every risk owned, scored and on record, with a full trail of who changed what and when.
 
-**Live demo (fictional data):** **Live demo (fictional data):** https://risktrail-demo.streamlit.app
+**Live demo (fictional data):** https://risktrail-demo.streamlit.app
 
 ## Why self-hosted?
 
@@ -80,3 +84,7 @@ Edward Owusu, CISA · GRC Analyst and IT Auditor · [ORCID 0009-0002-8422-912X](
 ## License
 
 MIT. See [LICENSE](LICENSE). Provided as is, without warranty.
+
+## How to cite
+
+Owusu, E. (2026). *RiskTrail: a self-hosted GRC system of record for small and mid-sized organizations* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25579141

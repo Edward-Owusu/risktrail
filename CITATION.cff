@@ -4,6 +4,8 @@ title: "RiskTrail: a self-hosted GRC system of record for small and mid-sized or
 version: 0.1.0
 date-released: 2026-12-23
 license: MIT
+doi: 10.5281/zenodo.25579141
+url: "https://risktrail-demo.streamlit.app"
 repository-code: "https://github.com/Edward-Owusu/risktrail"
 authors:
   - family-names: Owusu
