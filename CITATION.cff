@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RiskTrail: a self-hosted GRC system of record for small and mid-sized organizations"
+version: 0.1.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/Edward-Owusu/risktrail"
+authors:
+  - family-names: Owusu
+    given-names: Edward
+    orcid: "https://orcid.org/0009-0002-8422-912X"
+keywords:
+  - governance risk and compliance
+  - risk register
+  - risk management
+  - IT audit
+  - ISO 27001
+  - NIST CSF

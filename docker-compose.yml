@@ -1,0 +1,9 @@
+services:
+  risktrail:
+    build: .
+    container_name: risktrail
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data        # the database lives here: back this folder up
+    restart: unless-stopped
