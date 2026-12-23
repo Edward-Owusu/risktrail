@@ -4,7 +4,7 @@
 
 *RiskTrail* keeps every risk owned, scored and on record, with a full trail of who changed what and when.
 
-**Live demo (fictional data):** _add your Streamlit link here_
+**Live demo (fictional data):** **Live demo (fictional data):** https://risktrail-demo.streamlit.app
 
 ## Why self-hosted?
 
